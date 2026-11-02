@@ -12,7 +12,7 @@ flash it back. You need a laptop with `rkdeveloptool` and a USB-C cable to the m
 
 ## 1. Put the board in loader mode
 
-1. Connect the laptop to the mower's USB-C port which can be located underneath the top camera unit at the rear.
+1. Connect the laptop to the mower's USB-C port which can be located underneath the top camera unit (unscrew and remove) at the rear.
 2. Power the mower on while holding the recovery key (button labeled with a B).
 3. Check it shows up:
 
