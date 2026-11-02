@@ -1,6 +1,6 @@
 Easy method for updating the rootfs.img with a new password, ready for reflashing
 
-```
+```bash
 #!/usr/bin/env bash
 # Copy the stock Tron rootfs image, mount the copy, set the root and airseekers passwords in
 # /etc/shadow (and optionally allow root ssh / install an authorized key), unmount, fsck.
