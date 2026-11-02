@@ -54,7 +54,9 @@ sshpass -e ssh $MOWER_USER@$MOWER_HOST 'cd /userdata/ros2_stack && docker compos
   -f docker/docker-compose.yml -f docker/docker-compose.gui.yml up -d --force-recreate mower_gui'
 ```
 
-If the loaded tag differs from the one compose expects, `docker tag` it. Hard-refresh the browser afterwards.
+If the loaded tag differs from the one compose expects, `docker tag` it. Hard-refresh the browser afterwards (Ctrl+Shift+R; the service worker caches the old app).
+
+The image load is slow over a weak Wi-Fi link; do it while the mower is docked near the access point, or over Ethernet. Deploy the stack and the GUI together: the GUI's Bluetooth and Wi-Fi features depend on the matching stack version.
 
 ## After a restart, check
 

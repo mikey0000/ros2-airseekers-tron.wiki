@@ -47,3 +47,16 @@ Expect about 5 KB/s down, 1.5 KB/s up and 80 ms round trip. Reconnecting can tak
 - In the Tailscale admin console, enable MagicDNS and HTTPS certificates first.
 - It works over the mower's LTE link.
 - Video is not served over Tailscale.
+
+## Wi-Fi setup from the GUI
+
+Settings → Network (Tron profile): current link, band lock (Auto / 2.4 GHz / 5 GHz), power save,
+scanned networks with Join, saved networks with Connect and Forget. Changes need the app's stored
+token (the same one Bluetooth uses; fetched automatically on Wi-Fi) and drop the current link, so
+pair Bluetooth first as the way back in. If the page says Wi-Fi setup is not available, the GUI
+container cannot reach NetworkManager over D-Bus: check the `/run/dbus/system_bus_socket` mount
+in `docker/docker-compose.gui.yml` and any AppArmor profile on the container.
+
+Band advice: this mower's radio is single-antenna. 5 GHz gives the fastest link near the access
+point; 2.4 GHz reaches further but can fall to legacy rates on a busy channel, which makes the GUI
+reconnect constantly. Check the round-trip time in the Connection section after a change.
