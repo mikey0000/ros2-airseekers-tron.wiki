@@ -4,12 +4,6 @@ The stock image has ssh enabled for user `airseekers`, but the stock password is
 The only way in is to pull the root filesystem over USB, set your own passwords in it, and
 flash it back. You need a laptop with `rkdeveloptool` and a USB-C cable to the mower's port.
 
-## Why root is needed
-
-- The deploy scripts install udev rules, systemd units and zram swap on the host.
-- Docker runs as root.
-- Until you set your own password the mower runs with one shared by every Tron.
-
 ## 1. Put the board in loader mode
 
 1. Connect the laptop to the mower's USB-C port which can be located underneath the top camera unit (unscrew and remove) at the rear.
